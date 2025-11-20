@@ -1,4 +1,4 @@
-# NotationConvert.jsx, QuatationConvert.jsx
+# NotationConvert.jsx, QuotationConvert.jsx
 
 マークアップを、InDesign の本物のルビ・圏点・太字・縦中横・クォーテーション処理に一括変換するスクリプトです。
 
@@ -50,7 +50,7 @@
 
 ### 1-4. “…” と四分アキ・等幅クォート
 
-**この処理では `QuatationConvert.jsx` を用います。**
+**この処理では `QuotationConvert.jsx` を用います。**
 
 ```text
 “積雪”に注意
@@ -98,13 +98,13 @@
 3. スクリプトパネル内の **「ユーザー」フォルダを右クリック**
 4. **「エクスプローラー（または Finder）で表示」** をクリック  
    → ユーザースクリプト用フォルダが開きます
-5. ダウンロードした `NotationConvert.jsx` と `QuatationConvert.jsx`を**このフォルダに保存**します。
-6. （あるいは、テキストエディタで `NotationConvert.jsx` や `QuatationConvert.jsx`を作成し、スクリプトの中身を貼り付けて **このフォルダに保存** します）
+5. ダウンロードした `NotationConvert.jsx` と `QuotationConvert.jsx`を**このフォルダに保存**します。
+6. （あるいは、テキストエディタで `NotationConvert.jsx` や `QuotationConvert.jsx`を作成し、スクリプトの中身を貼り付けて **このフォルダに保存** します）
 
 > Windows の場合、拡張子が `NotationConvert.jsx.txt` にならないよう注意してください。  
 > エクスプローラーで「ファイル名拡張子」を表示して確認すると安心です。
 
-スクリプトパネルに `NotationConvert.jsx`、`QuatationConvert.jsx` が表示されていれば導入完了です。
+スクリプトパネルに `NotationConvert.jsx`、`QuotationConvert.jsx` が表示されていれば導入完了です。
 
 
 ![導入完了](/images/image2.jpg)
@@ -177,7 +177,7 @@
 
 **“ と ” にだけ適用する専用スタイル**です。
 
-**`QuatationConvert.jsx` を用いて変換します。**
+**`QuotationConvert.jsx` を用いて変換します。**
 
 1. 新規文字スタイル → 名前を **「等幅クォート」**
    
@@ -216,7 +216,7 @@
    “積雪”に注意
    ```
 3. **［ウィンドウ → ユーティリティ → スクリプト］** を開き、
-   User フォルダ内の `NotationConvert.jsx` あるいは `QuatationConvert.jsx` をダブルクリック
+   User フォルダ内の `NotationConvert.jsx` あるいは `QuotationConvert.jsx` をダブルクリック
 
 処理が走り、最後に変換件数のダイアログが表示されます。  
 問題があればすぐに **Ctrl+Z / Cmd+Z で全体を元に戻せる**ので、  
